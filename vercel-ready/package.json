@@ -1,0 +1,15 @@
+{
+  "name": "debate-bracket",
+  "version": "1.2.0",
+  "private": true,
+  "description": "招新赛选手管理与排阵工具",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.2"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
