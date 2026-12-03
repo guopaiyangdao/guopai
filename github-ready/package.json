@@ -1,0 +1,8 @@
+{
+  "name": "debate-bracket",
+  "version": "1.1.0",
+  "private": true,
+  "description": "招新赛选手管理与排阵工具",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"}
+}
